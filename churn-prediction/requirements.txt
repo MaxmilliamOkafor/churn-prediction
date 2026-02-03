@@ -1,0 +1,21 @@
+# Deep Learning
+torch>=2.0.0
+torch-summary>=1.4.0
+
+# MLOps
+apache-airflow>=2.7.0
+feast>=0.34.0
+
+# Streaming
+kafka-python>=2.0.2
+
+# CRM Integration
+simple-salesforce>=1.12.0
+
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Testing
+pytest>=7.4.0
